@@ -1,0 +1,84 @@
+
+<odoo>
+    <record id="view_delivery_exception_list" model="ir.ui.view">
+        <field name="name">delivery.exception.list</field>
+        <field name="model">delivery.exception</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="picking_id"/>
+                <field name="partner_id"/>
+                <field name="issue_type"/>
+                <field name="priority"/>
+                <field name="assigned_to"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_delivery_exception_form" model="ir.ui.view">
+        <field name="name">delivery.exception.form</field>
+        <field name="model">delivery.exception</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_start_review"
+                            type="object"
+                            string="Start Review"
+                            invisible="state != 'new'"/>
+
+                    <button name="action_resolve"
+                            type="object"
+                            string="Resolve"
+                            invisible="state != 'review'"/>
+
+                    <button name="action_reset"
+                            type="object"
+                            string="Reset"
+                            invisible="state == 'new'"/>
+
+                    <field name="state" widget="statusbar"/>
+                </header>
+
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="picking_id"/>
+                            <field name="partner_id" readonly="1"/>
+                            <field name="issue_type"/>
+                            <field name="reason"/>
+                        </group>
+
+                        <group>
+                            <field name="priority"/>
+                            <field name="assigned_to"/>
+                        </group>
+                    </group>
+
+                    <group>
+                        <field name="description"/>
+                        <field name="resolution_note"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_delivery_exception"
+            model="ir.actions.act_window">
+        <field name="name">Delivery Exceptions</field>
+        <field name="res_model">delivery.exception</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_delivery_exception_root"
+              name="Delivery Issues"
+              sequence="90"/>
+
+    <menuitem id="menu_delivery_exception"
+              name="Manage Exceptions"
+              parent="menu_delivery_exception_root"
+              action="action_delivery_exception"
+              sequence="10"/>
+</odoo>
