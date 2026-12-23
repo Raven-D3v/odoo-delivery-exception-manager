@@ -1,0 +1,1 @@
+# odoo-delivery-exception-manager
