@@ -1,6 +1,6 @@
 # Delivery Exception Manager — Odoo Custom Module
 
-![Delivery Exception Manager](src/delivery-exception-dashboard.png)
+![Delivery Exception Manager](src/image.png)
 
 **A custom Odoo module for recording, tracking, and resolving delivery problems in one place.**
 
@@ -85,7 +85,7 @@ Delivery Problem
 
 View recorded delivery issues in one centralized list.
 
-![Delivery Exception List](src/delivery-exception-list.png)
+![Delivery Exception List](src/image%20(1).png)
 
 *List of delivery exceptions showing delivery reference, customer, issue type, priority, assigned employee, and status.*
 
@@ -93,7 +93,7 @@ View recorded delivery issues in one centralized list.
 
 Select an existing delivery and record the problem.
 
-![Delivery Exception Form](src/delivery-exception-form.png)
+![Delivery Exception Form](src/image%20(2).png)
 
 *Form containing delivery details, customer information, issue type, reason, priority, and employee assignment.*
 
@@ -101,7 +101,7 @@ Select an existing delivery and record the problem.
 
 Move an issue through its management stages.
 
-![Delivery Exception Status](src/delivery-exception-status.png)
+![Delivery Exception Status](src/image%20(3).png)
 
 *Status tracking from New to Under Review and Resolved.*
 
@@ -109,7 +109,7 @@ Move an issue through its management stages.
 
 Require a resolution note before marking an issue as resolved.
 
-![Delivery Exception Resolution](src/delivery-exception-resolution.png)
+![Delivery Exception Resolution](src/image%20(4).png)
 
 *Resolution notes provide a record of how the delivery problem was handled.*
 
@@ -182,3 +182,22 @@ Delivery problems cannot always be prevented, but they can be managed better.
 This project explores how a custom ERP module can turn scattered delivery reports into organized, trackable, and accountable business records.
 
 **Focus Areas:** Business Analysis | Odoo ERP | Python Development | Workflow Management | Systems Integration
+
+---
+
+## Demo Request 
+
+If you'd like to see the system in action or walk through the architecture and workflows, feel free to reach out.
+
+👉 **Message me for a live demo or system walkthrough.**
+
+🌍 **[All Links & Socials](https://linktr.ee/projectRaven)**  
+📧 project.raven2024@gmail.com
+
+<p align="left">
+  <a href="https://www.facebook.com/profile.php?id=61562294530876"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white" /></a>
+  <a href="https://www.instagram.com/project.raven2024"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/raven-klein-r-8705222b6"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@project_raven2024"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white" /></a>
+  <a href="mailto:project.raven2024@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
+</p>
